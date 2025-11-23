@@ -1,0 +1,93 @@
+header {
+width: 100%;
+height: 150px;
+background-color: #FF6633;
+}
+footer {
+width: 100%;
+height: 150px;
+background-color: #009900;
+}
+Table {
+table-layout: fixed;
+width: 75%; }
+#Groen {
+width: 100%;
+height: 50px;
+background-color: #FFFF99;
+}
+#imga {
+width: 100%;
+height: 50px;
+background-color: #FFCC33;
+}
+#Blauw {
+width: 100%;
+height: 50px;
+background-color: #999933;
+}
+#imgb {
+width: 100%;
+height: 50Px;
+background-color: #CC6699;
+}
+#Paars {
+width: 100%;
+height: 50px;
+background-color: #66FFCC;
+}
+#imgc {
+width: 100%;
+height: 50px;
+background-color: #CC9900;
+}
+#Rood {
+width: 100%;
+height: 50px;
+background-color: #FFCC33;
+}
+#imgd {
+width: 100%;
+height: 50px;
+background-color: #00CCFF;
+}
+#Oranje {
+width: 100%;
+height: 50px;
+background-color: #996666;
+}
+#imge {
+width: 100%;
+height: 50px;
+background-color: #FF0099;
+}
+#Geel {
+width: 100%;
+height: 50px;
+background-color: #CC9966;
+}
+#imgf {
+width: 100%;
+height: 50px;
+background-color: #339933;
+}
+#Zwart {
+width: 100%;
+height: 50px;
+background-color: #9933CC;
+}
+#imgg {
+width: 100%;
+height: 50px;
+background-color: #99FFFF;
+}
+#Wit {
+width: 100%;
+height: 50px;
+background-color: #CC0000;
+}
+#imgh {
+width: 100%;
+height: 50px;
+background-color: #00FF33;
+}
